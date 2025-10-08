@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit your Message</title>
+    <style>
+        body{
+            background-color: lemonchiffon;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            background-color:cornflowerblue;
+            margin-top: 100px;
+            padding: 50px;
+            border: 2px solid black;
+            border-radius: 16px;
+
+        }
+        button{
+            padding: 5px;
+            background-color: greenyellow;
+            border-radius: 16px;
+        }
+        h2{
+            background-color: yellow;
+            color: red;
+            border-radius: 8px;
+            padding: 5px;
+        }
+        .info{
+            background-color: red;
+            color: yellow;
+            padding: 5px;
+            border-radius: 8px;
+        }
+        textarea{
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Edit your Message..</h2>
+        <div class="info">
+        <p>id: <%= chat._id %></p>
+        
+        <p>Send Chat From: <b><%= chat.from %></b></p>
+        
+        <p>Recieved Chat to: <b><%= chat.to %></b></p>
+        </div>
+        <br>
+        <form method="post" action="/chats/<%= chat._id %>?_method=PUT">
+            <textarea name="msg" rows="10" cols="50"><%= chat.msg %></textarea><br><br>
+            <button>Edit Message</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>new chat</title>
+    <style>
+        body{
+            background-color: aliceblue;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            height: 50vh;
+            background-color: aquamarine;
+            width: 70vh;
+            margin-top: 100px;
+            border: 2px solid black;
+            border-radius: 16px;
+            padding-left: 150px;
+            padding-top: 20px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+
+    <form method="post" action="/chats">
+
+    <h2>Create new chats..</h2>
+
+    <input placeholder="who are you" name="from">
+    <br><br>
+    <textarea placeholder="write your message here.." name="msg"></textarea>
+     <br><br>
+     <input placeholder="who is reciever" name="to">
+      <br><br>
+      <button>Submit</button>
+
+      </form>
+      </div>
+</body>
+</html>
